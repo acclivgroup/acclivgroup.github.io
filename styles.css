@@ -389,3 +389,21 @@ a.post.reveal.in:hover{transform:translateY(-4px)}
   body:has(.tool) main>section:has(.srcline),body:has(.checklist) main>section:has(.srcline){display:block!important}
   .srcline a::after{content:" (" attr(href) ")";font-size:8.5pt;color:#585b6b;word-break:break-all}
 }
+
+/* ---------- tighter vertical rhythm ---------- */
+section{padding:clamp(44px,6vw,84px) 0}
+.tight{padding-top:0}
+.hero.inner{padding:128px 0 128px}
+.lift{margin-top:-96px}
+main>section:has(> .wrap > .srcline:only-child){padding:0 0 clamp(20px,3vw,32px);margin-top:calc(-1 * clamp(24px,4vw,56px))}
+.srcline{display:inline-flex;flex-wrap:wrap;gap:4px 8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:13.5px}
+section.rel{padding-top:clamp(28px,4vw,56px)}
+section.ctab{padding-bottom:clamp(44px,6vw,72px)}
+footer{padding:56px 0 32px}
+.fbig{margin:32px 0 18px}
+@media(max-width:760px){
+  section{padding:40px 0}
+  .tight{padding-top:0}
+  .hero.inner{padding:112px 0 96px}
+  .lift{margin-top:-64px}
+}

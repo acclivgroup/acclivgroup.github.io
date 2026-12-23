@@ -71,8 +71,14 @@ const io = new IntersectionObserver(es => es.forEach(e => {
   e.target.querySelectorAll('[data-to]').forEach(count);
   if (e.target.dataset.to) count(e.target);
   io.unobserve(e.target);
-}), { threshold: .18 });
+}), { threshold: 0, rootMargin: '0px 0px -6% 0px' });
 document.querySelectorAll('.reveal,.spark,.step,.tiers').forEach(el => io.observe(el));
+/* safety net: never leave content hidden (tall blocks, fast scrolls, print, old browsers) */
+const showAll = () => document.querySelectorAll('.reveal:not(.in),.spark:not(.in),.step:not(.in),.tiers:not(.in)').forEach(el => {
+  if (el.getBoundingClientRect().top < innerHeight * 1.2) { el.classList.add('in'); el.querySelectorAll('[data-to]').forEach(count); io.unobserve(el); }
+});
+addEventListener('scroll', () => requestAnimationFrame(showAll), { passive: true });
+setTimeout(showAll, 1200);
 
 /* cards: soft light follows the pointer, slight tilt */
 if (fine && !still) document.querySelectorAll('.card').forEach(c => {
