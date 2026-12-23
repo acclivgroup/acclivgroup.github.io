@@ -589,3 +589,14 @@ header.solid .bar{backdrop-filter:none!important;-webkit-backdrop-filter:none!im
 .hmap.off .hglow{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.hglow{animation:none;opacity:.5;transform:scale(1.3)}}
 @media print{.hglow{display:none}}
+
+/* neighbourhood pages: REALTOR.ca search links */
+.rca{padding-top:0}
+.rcabox{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 32px;box-shadow:var(--sh1)}
+.rcabox h2{font-size:clamp(24px,2.6vw,32px);margin:10px 0 8px}
+.rcabox p{margin:0;color:var(--soft);font-size:15px;max-width:34em}
+.rcabtns{display:flex;flex-wrap:wrap;gap:12px}
+.rcabtns .btn.line{background:none;color:var(--blue);border:1.5px solid var(--blue);box-shadow:none}
+.rcabtns svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:820px){.rcabox{grid-template-columns:1fr;padding:24px}}
+@media print{.rca{display:none}}
