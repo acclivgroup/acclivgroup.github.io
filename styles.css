@@ -560,3 +560,5 @@ input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;
 @keyframes rotin{from{transform:translateY(100%);opacity:0}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){.hmap .outline,.hmap .ring{stroke-dashoffset:0;animation:none}.hpin{opacity:1;animation:none}.hpin .pulse{animation:none;opacity:0}}
 @media print{.hmap{display:none}}
+.rot{overflow:visible;overflow-y:clip;overflow-clip-margin:.18em}
+.rot>span{padding-right:.05em;margin-right:-.05em}

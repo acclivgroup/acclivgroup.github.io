@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612232009">
+<link rel="stylesheet" href="styles.css?v=202612232011">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -99,7 +99,7 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612232009"></script>
+<script src="site.js?v=202612232011"></script>
 <script>
 (function(){
 /* path tabs */
@@ -132,8 +132,8 @@ fetch('data/home.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
 if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 const words=['home','buying','renting','moving'];let i=0;
 setInterval(()=>{if(document.hidden)return;i=(i+1)%words.length;const old=el.firstElementChild;const n=document.createElement('span');n.textContent=words[i];n.className='in';
-old.classList.add('out');el.appendChild(n);el.style.width=n.offsetWidth+'px';setTimeout(()=>{old.remove();n.className='';},600);},2600);
-el.style.width=el.firstElementChild.offsetWidth+'px';})();
+old.classList.add('out');el.appendChild(n);el.style.width=Math.ceil(n.getBoundingClientRect().width)+'px';setTimeout(()=>{old.remove();n.className='';},600);},2600);
+el.style.width=Math.ceil(el.firstElementChild.getBoundingClientRect().width)+'px';})();
 </script>
 </body>
 </html>
