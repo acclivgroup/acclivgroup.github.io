@@ -530,3 +530,33 @@ input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;
 .hero.home{min-height:min(88svh,820px)}
 .hero.home .topo{opacity:.3}
 @media(max-width:760px){.hero.home{min-height:0}.hero.home .topo{opacity:.18}}
+
+/* ---------- banner map and rotating word ---------- */
+.hero.home.map .hgrid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.hero.home.map .hgrid>div:first-child{max-width:none}
+.hmap{position:relative}
+.hmap svg{width:100%;height:auto;display:block;overflow:visible}
+.hmap .outline{fill:rgba(255,255,255,.06);stroke:var(--lime);stroke-width:2.2;stroke-linejoin:round;stroke-dasharray:1800;stroke-dashoffset:1800;animation:hdraw 2.2s .5s var(--ease) forwards}
+.hmap .ring{fill:none;stroke:rgba(190,204,255,.32);stroke-width:1.1;stroke-dasharray:1400;stroke-dashoffset:1400;animation:hdraw 2.6s .8s var(--ease) forwards}
+.hmap .river{fill:none;stroke:rgba(160,182,255,.55);stroke-width:9;stroke-linecap:round}
+.hmap .rlab,.hmap .dlab{font-size:13px;fill:rgba(235,238,255,.7)}
+.hmap .dt{fill:#fff}
+.hpin{cursor:pointer;opacity:0;animation:hpop .5s var(--d) var(--ease) forwards}
+.hpin .dot{fill:var(--lime);stroke:var(--blue2);stroke-width:3}
+.hpin .pulse{fill:var(--lime);opacity:.25;transform-box:fill-box;transform-origin:center;animation:hpulse 2.6s calc(var(--d) + .4s) ease-out infinite}
+.hpin text{font-size:16px;font-weight:600;fill:#fff;paint-order:stroke;stroke:rgba(12,19,64,.55);stroke-width:4px}
+.hpin:hover .dot,.hpin:focus-visible .dot{fill:#fff}
+.hpin:hover text,.hpin:focus-visible text{fill:var(--lime)}
+.hpin:focus{outline:none}
+.hmapnote{margin:8px 0 0;font-size:13px;color:rgba(235,238,255,.62);text-align:right}
+@keyframes hdraw{to{stroke-dashoffset:0}}
+@keyframes hpop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes hpulse{0%{transform:scale(.6);opacity:.45}100%{transform:scale(2.1);opacity:0}}
+@media(max-width:900px){.hero.home.map .hgrid{grid-template-columns:1fr}.hmap{max-width:560px;margin:8px auto 0;width:100%}.hmapnote{text-align:center}}
+.rot{display:inline-grid;vertical-align:bottom;overflow:hidden;transition:width .45s var(--ease);white-space:nowrap}
+.rot>span{grid-area:1/1;display:inline-block;transition:transform .55s var(--ease),opacity .55s}
+.rot>span.in{animation:rotin .55s var(--ease)}
+.rot>span.out{transform:translateY(-100%);opacity:0}
+@keyframes rotin{from{transform:translateY(100%);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.hmap .outline,.hmap .ring{stroke-dashoffset:0;animation:none}.hpin{opacity:1;animation:none}.hpin .pulse{animation:none;opacity:0}}
+@media print{.hmap{display:none}}
