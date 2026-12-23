@@ -299,3 +299,27 @@ a.post.reveal.in:hover{transform:translateY(-4px)}
 .onlight .tier b{color:var(--accent)}
 .onlight .tier i{background:var(--bg2)}
 .onlight .tier i em{background:linear-gradient(90deg,var(--blue),#2c46d6)}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--lime);color:#11163a;padding:12px 18px;border-radius:12px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.stamp{margin-top:18px;font-size:13px;color:rgba(235,238,255,.7);font-weight:500}
+@media(max-width:760px){body::after{display:none}.topo{opacity:.14}}
+.sharebar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;position:relative;z-index:1}
+.sharebar button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.sharebar span{font-size:13px;color:rgba(235,238,255,.75)}
+.total{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;margin-top:6px;font-weight:600;color:#fff}
+.quiz{display:grid;gap:18px}
+.quiz fieldset{border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin:0;background:var(--bg)}
+.quiz legend{font-weight:600;padding:0 6px}
+.quiz label{display:flex;gap:10px;align-items:center;font-weight:500;margin:8px 0 0;min-height:36px;cursor:pointer}
+.quiz input{width:20px;height:20px;min-height:0;accent-color:var(--blue);box-shadow:none}
+.rank{display:grid;gap:10px}
+.rank a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;text-decoration:none;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.08);color:#fff}
+.rank a i{grid-column:1/-1;height:7px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.rank a i em{display:block;height:100%;background:var(--lime);border-radius:9px;transition:width .6s var(--ease)}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.terms{grid-template-columns:1fr}}
+.term{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--sh1)}
+.term h3{font-size:17px;margin-bottom:6px}
+.term p{color:var(--soft);font-size:15px}
+.letters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.letters a{min-width:40px;min-height:40px;display:grid;place-items:center;border-radius:10px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-weight:600}

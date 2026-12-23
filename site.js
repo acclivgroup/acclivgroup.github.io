@@ -36,7 +36,7 @@ const frame = () => {
   const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
   hd.classList.toggle('solid', y > 40);
   if (bar) bar.style.transform = 'scaleY(' + (h > 0 ? y / h : 0) + ')';
-  if (!still) for (const el of layers) {
+  if (!still && innerWidth > 760) for (const el of layers) {
     const d = +el.dataset.depth;
     el.style.transform = 'translate3d(' + (mx * d * 18) + 'px,' + (y * d * .35 + my * d * 10) + 'px,0)';
   }
