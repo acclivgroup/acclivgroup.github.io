@@ -48,22 +48,18 @@ const stepFill = stepsBox && stepsBox.querySelector('.fill');
 let mx = 0, my = 0, ticking = false;
 const frame = () => {
   ticking = false;
-  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  const y = scrollY;
   const sol = y > 40; if (sol !== hd._sol) { hd._sol = sol; hd.classList.toggle('solid', sol); }
-  if (bar) bar.style.transform = 'scaleY(' + (h > 0 ? y / h : 0) + ')';
+  
   if (false) for (const el of layers) {
     const d = +el.dataset.depth;
     el.style.transform = 'translate3d(' + (mx * d * 18) + 'px,' + (y * d * .35 + my * d * 10) + 'px,0)';
   }
-  if (stepFill) {
-    const r = stepsBox.getBoundingClientRect();
-    const p = Math.min(1, Math.max(0, (innerHeight * .6 - r.top) / r.height));
-    stepFill.style.height = (p * 100) + '%';
-  }
+
 };
 const ask = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
 addEventListener('scroll', ask, { passive: true });
-addEventListener('resize', ask);
+if (stepFill) stepFill.style.height = '100%';
 
 frame();
 
@@ -85,14 +81,14 @@ const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.target.dataset.to) count(e.target);
   io.unobserve(e.target);
 }), { threshold: 0, rootMargin: '0px 0px -6% 0px' });
-document.querySelectorAll('.reveal,.spark,.step,.tiers').forEach(el => io.observe(el));
+document.querySelectorAll('.reveal,.spark,.step,.tiers').forEach(el => io.observe(el)); document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
 /* safety net: never leave content hidden (tall blocks, fast scrolls, print, old browsers) */
 const showAll = () => document.querySelectorAll('.reveal:not(.in),.spark:not(.in),.step:not(.in),.tiers:not(.in)').forEach(el => {
   if (el.getBoundingClientRect().top < innerHeight * 1.2) { el.classList.add('in'); el.querySelectorAll('[data-to]').forEach(count); io.unobserve(el); }
 });
 if (location.hash) showAll();
 let lastShow = 0;
-addEventListener('scroll', () => { const t = performance.now(); if (t - lastShow > 300) { lastShow = t; requestAnimationFrame(showAll); } }, { passive: true });
+
 setTimeout(showAll, 1200);
 
 /* cards: soft light follows the pointer, slight tilt */
