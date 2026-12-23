@@ -1,12 +1,12 @@
 /* Accliv Group: shared behaviour for every page.
    ---------------------------------------------------------------
-   TRACKING SLOT. Leave both empty until launch. When they are set,
+   TRACKING SLOT. HubSpot is set (Dec 2026); Meta stays empty until launch. When they are set,
    visitors see a consent prompt first, and the scripts load only
    after they choose "Accept".
      HUBSPOT_ID:   the number from HubSpot > Settings > Tracking code
      META_PIXEL_ID: the ID from Meta Events Manager
    --------------------------------------------------------------- */
-const ACCLIV = { HUBSPOT_ID: '', META_PIXEL_ID: '' };
+const ACCLIV = { HUBSPOT_ID: '344016084', HUBSPOT_HOST: 'js-na3.hs-scripts.com', META_PIXEL_ID: '' };
 
 {
 const $ = id => document.getElementById(id);
@@ -99,7 +99,7 @@ const load = () => {
   if (ACCLIV.HUBSPOT_ID) {
     const s = document.createElement('script');
     s.id = 'hs-script-loader'; s.async = s.defer = true;
-    s.src = 'https://js.hs-scripts.com/' + encodeURIComponent(ACCLIV.HUBSPOT_ID) + '.js';
+    s.src = 'https://' + (ACCLIV.HUBSPOT_HOST || 'js.hs-scripts.com') + '/' + encodeURIComponent(ACCLIV.HUBSPOT_ID) + '.js';
     document.head.appendChild(s);
   }
   if (ACCLIV.META_PIXEL_ID) {
@@ -115,7 +115,7 @@ if (ACCLIV.HUBSPOT_ID || ACCLIV.META_PIXEL_ID) {
     const root = document.querySelector('script[src$="site.js"]').getAttribute('src').replace('site.js', '');
     const box = document.createElement('div');
     box.className = 'consent';
-    box.innerHTML = '<p>This site uses cookies to understand visits and to measure ads. See the <a href="' + root + 'privacy.html">privacy policy</a>.</p><div class="row2"><button class="btn plain" data-c="yes">Accept</button><button class="btn plain ghostd" data-c="no">No thanks</button></div>';
+    box.innerHTML = '<p>With your OK, this site uses HubSpot cookies to see which pages people visit. Nothing loads unless you accept. See the <a href="' + root + 'privacy.html">privacy policy</a>.</p><div class="row2"><button class="btn plain" data-c="yes">Accept</button><button class="btn plain ghostd" data-c="no">No thanks</button></div>';
     document.body.appendChild(box);
     box.addEventListener('click', e => {
       const c = e.target.dataset.c; if (!c) return;
