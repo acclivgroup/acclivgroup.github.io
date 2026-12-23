@@ -437,3 +437,21 @@ header.solid .nv .top:hover,header.solid .nv .dd.open>.top,header.solid .nv .top
  nav{max-height:calc(100svh - 100px);overflow:auto}
 }
 .ddp a{opacity:1}
+
+/* ---------- fixes: sources strip clickable, branded checkboxes ---------- */
+main>section:has(> .wrap > .srcline:only-child){position:relative;z-index:6}
+.srcline,.srcline a{position:relative;z-index:6}
+input[type=checkbox],input[type=radio]{-webkit-appearance:none;appearance:none;flex:none;width:22px;height:22px;min-height:0;padding:0;margin:0;border:2px solid #b9b2a3;background:var(--card);box-shadow:none;cursor:pointer;display:inline-grid;place-content:center;transition:background .2s,border-color .2s}
+input[type=checkbox]{border-radius:7px}
+input[type=radio]{border-radius:50%}
+input[type=checkbox]::after{content:"";width:11px;height:6px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:translate(0,-1px) rotate(-45deg) scale(0);transition:transform .15s}
+input[type=radio]::after{content:"";width:10px;height:10px;border-radius:50%;background:#fff;transform:scale(0);transition:transform .15s}
+input[type=checkbox]:checked,input[type=radio]:checked{background:var(--blue);border-color:var(--blue)}
+input[type=checkbox]:checked::after{transform:translate(0,-1px) rotate(-45deg) scale(1)}
+input[type=radio]:checked::after{transform:scale(1)}
+input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;box-shadow:0 0 0 4px rgba(29,51,184,.22)}
+.cgroup label{align-items:flex-start;margin:0;font-weight:500;font-size:16px}
+.cgroup label input{margin-top:1px}
+.cgroup ul{gap:14px}
+.quiz label{align-items:center}
+@media print{input[type=checkbox]{border:1.5px solid #555!important;background:#fff!important}input[type=checkbox]:checked{background:#1d33b8!important}}
