@@ -112,7 +112,7 @@ if (ACCLIV.HUBSPOT_ID || ACCLIV.META_PIXEL_ID) {
   try { choice = localStorage.getItem('accliv-consent'); } catch (e) {}
   if (choice === 'yes') load();
   else if (choice !== 'no') {
-    const root = document.querySelector('script[src$="site.js"]').getAttribute('src').replace('site.js', '');
+    const root = document.querySelector('script[src*="site.js"]').getAttribute('src').replace(/site\.js.*$/, '');
     const box = document.createElement('div');
     box.className = 'consent';
     box.innerHTML = '<p>With your OK, this site uses HubSpot cookies to see which pages people visit. Nothing loads unless you accept. See the <a href="' + root + 'privacy.html">privacy policy</a>.</p><div class="row2"><button class="btn plain" data-c="yes">Accept</button><button class="btn plain ghostd" data-c="no">No thanks</button></div>';
