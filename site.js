@@ -125,3 +125,11 @@ if (ACCLIV.HUBSPOT_ID || ACCLIV.META_PIXEL_ID) {
   }
 }
 }
+
+/* Print results: date the page, open hidden assumptions, finish bar widths */
+window.addEventListener('beforeprint', () => {
+  const d = new Date().toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
+  document.querySelectorAll('.pdate').forEach(e => { e.textContent = 'Prepared ' + d; });
+  document.querySelectorAll('.tool details').forEach(e => { e.open = true; });
+  document.querySelectorAll('[data-w]').forEach(e => { e.style.width = e.dataset.w + '%'; });
+});
