@@ -64,9 +64,7 @@ const frame = () => {
 const ask = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
 addEventListener('scroll', ask, { passive: true });
 addEventListener('resize', ask);
-if (fine && !still) addEventListener('pointermove', e => {
-  mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; ask();
-}, { passive: true });
+
 frame();
 
 /* reveal on scroll, with count-up numbers */
@@ -93,7 +91,8 @@ const showAll = () => document.querySelectorAll('.reveal:not(.in),.spark:not(.in
   if (el.getBoundingClientRect().top < innerHeight * 1.2) { el.classList.add('in'); el.querySelectorAll('[data-to]').forEach(count); io.unobserve(el); }
 });
 if (location.hash) showAll();
-addEventListener('scroll', () => requestAnimationFrame(showAll), { passive: true });
+let lastShow = 0;
+addEventListener('scroll', () => { const t = performance.now(); if (t - lastShow > 300) { lastShow = t; requestAnimationFrame(showAll); } }, { passive: true });
 setTimeout(showAll, 1200);
 
 /* cards: soft light follows the pointer, slight tilt */
