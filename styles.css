@@ -571,3 +571,10 @@ header.solid .bar{backdrop-filter:none!important;-webkit-backdrop-filter:none!im
 .hstart{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-weight:600;font-size:17px;color:var(--lime);text-decoration:none;border-bottom:2px solid rgba(216,242,106,.45);padding-bottom:4px}
 .hstart:hover{border-color:var(--lime)}
 .hstart svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* banner map: every dot glows to invite a tap (transform and opacity only) */
+.hpin .pulse{opacity:0;transform-box:fill-box;transform-origin:center;animation:hglow 2.4s ease-out infinite;animation-delay:calc(var(--d) + .6s)}
+.hmap.off .hpin .pulse{animation-play-state:paused}
+.hpin .glow{fill:var(--lime);opacity:.22}
+@keyframes hglow{0%{transform:scale(.7);opacity:.6}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
+@media(prefers-reduced-motion:reduce){.hpin .pulse{animation:none;opacity:.3;transform:scale(1.4)}}
