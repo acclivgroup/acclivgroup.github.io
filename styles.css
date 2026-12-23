@@ -579,3 +579,13 @@ header.solid .bar{backdrop-filter:none!important;-webkit-backdrop-filter:none!im
 @keyframes hglow{0%{transform:scale(.7);opacity:.6}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
 @media(prefers-reduced-motion:reduce){.hpin .pulse{animation:none;opacity:.3;transform:scale(1.4)}}
 .hero.home.map h1{font-size:clamp(42px,5.4vw,80px)}
+
+/* glow rings as their own GPU layers: the map and background are never redrawn */
+.hpin .pulse{display:none}
+.hmapbox{position:relative}
+.hmap{contain:layout paint}
+.hglow{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:radial-gradient(circle,rgba(216,242,106,.75) 0%,rgba(216,242,106,.35) 45%,rgba(216,242,106,0) 70%);pointer-events:none;will-change:transform,opacity;transform:scale(.6);opacity:0;animation:hglow2 2.4s ease-out infinite;animation-delay:calc(var(--d) + .6s)}
+@keyframes hglow2{0%{transform:scale(.6);opacity:.9}70%{transform:scale(2.4);opacity:0}100%{transform:scale(2.4);opacity:0}}
+.hmap.off .hglow{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.hglow{animation:none;opacity:.5;transform:scale(1.3)}}
+@media print{.hglow{display:none}}
