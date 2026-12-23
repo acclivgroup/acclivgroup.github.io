@@ -578,3 +578,4 @@ header.solid .bar{backdrop-filter:none!important;-webkit-backdrop-filter:none!im
 .hpin .glow{fill:var(--lime);opacity:.22}
 @keyframes hglow{0%{transform:scale(.7);opacity:.6}70%{transform:scale(2.2);opacity:0}100%{transform:scale(2.2);opacity:0}}
 @media(prefers-reduced-motion:reduce){.hpin .pulse{animation:none;opacity:.3;transform:scale(1.4)}}
+.hero.home.map h1{font-size:clamp(42px,5.4vw,80px)}
