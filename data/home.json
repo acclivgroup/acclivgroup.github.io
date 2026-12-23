@@ -1,0 +1,27 @@
+{
+  "updated": "2026-12-23",
+  "week": {
+    "note": "Latest published figures. Checked December 23, 2026.",
+    "items": [
+      {"label": "Average sale price", "value": "$668,321", "note": "November 2026, down 1.7% from a year earlier", "src": "OREB"},
+      {"label": "Bank of Canada rate", "value": "2.75%", "note": "Raised by 0.25 on December 9, 2026", "src": "Bank of Canada"},
+      {"label": "Homes for sale", "value": "4,009", "note": "Active listings, November 2026, up 5.8%", "src": "OREB"},
+      {"label": "Months of inventory", "value": "4.7", "note": "November 2026, balanced and leaning to buyers", "src": "OREB"}
+    ]
+  },
+  "dates": [
+    {"date": "2026-12-31", "title": "FHSA contributions for 2026", "note": "Last day for contributions to count toward your 2026 deduction.", "src": "CRA"},
+    {"date": "2027-01-01", "title": "2027 rent increase guideline", "note": "Most Ontario rents can rise by up to 1.9% in 2027.", "src": "Ontario"},
+    {"date": "2027-01-27", "title": "Bank of Canada rate decision", "note": "Next announcement, at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-03-01", "title": "RRSP deadline for 2026", "note": "Last day for RRSP contributions to count for the 2026 tax year.", "src": "CRA"},
+    {"date": "2027-03-03", "title": "Bank of Canada rate decision", "note": "Announcement at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-04-28", "title": "Bank of Canada rate decision", "note": "Announcement at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-06-02", "title": "Bank of Canada rate decision", "note": "Announcement at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-07-21", "title": "Bank of Canada rate decision", "note": "Announcement at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-09-08", "title": "Bank of Canada rate decision", "note": "Announcement at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-10-27", "title": "Bank of Canada rate decision", "note": "Announcement at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-12-08", "title": "Bank of Canada rate decision", "note": "Announcement at 9:45 a.m. ET.", "src": "Bank of Canada"},
+    {"date": "2027-12-31", "title": "FHSA contributions for 2027", "note": "Last day for contributions to count toward your 2027 deduction.", "src": "CRA"}
+  ],
+  "posts": []
+}
