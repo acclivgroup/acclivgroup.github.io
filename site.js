@@ -92,6 +92,7 @@ document.querySelectorAll('.reveal,.spark,.step,.tiers').forEach(el => io.observ
 const showAll = () => document.querySelectorAll('.reveal:not(.in),.spark:not(.in),.step:not(.in),.tiers:not(.in)').forEach(el => {
   if (el.getBoundingClientRect().top < innerHeight * 1.2) { el.classList.add('in'); el.querySelectorAll('[data-to]').forEach(count); io.unobserve(el); }
 });
+if (location.hash) showAll();
 addEventListener('scroll', () => requestAnimationFrame(showAll), { passive: true });
 setTimeout(showAll, 1200);
 

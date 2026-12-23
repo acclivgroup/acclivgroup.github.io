@@ -455,3 +455,4 @@ input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;
 .cgroup ul{gap:14px}
 .quiz label{align-items:center}
 @media print{input[type=checkbox]{border:1.5px solid #555!important;background:#fff!important}input[type=checkbox]:checked{background:#1d33b8!important}}
+.srcgroup:target{border-color:var(--blue);box-shadow:0 0 0 3px rgba(29,51,184,.18),var(--sh1)}
