@@ -522,3 +522,4 @@ input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;
 .adot:focus-visible text{text-decoration:underline}
 .pmap .fine{margin:10px 4px 0}
 @media print{#start,#week,#dates,#areas{display:none!important}}
+@media(max-width:560px){.ptabs{flex-direction:column}.ptabs button{flex:0 0 auto;min-height:48px}}
