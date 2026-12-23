@@ -559,3 +559,6 @@ input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;
 .rot.pre{opacity:0;transform:translateY(.18em);transition:none}
 @media(prefers-reduced-motion:reduce){.hmap .outline,.hmap .ring{stroke-dashoffset:0;animation:none}.hpin{opacity:1;animation:none}.hpin .pulse{animation:none;opacity:0}}
 @media print{.hmap{display:none}}
+.hero.home.map.min{min-height:min(78svh,720px);padding:120px 0 150px}
+.hero.home.map.min h1{margin-bottom:0}
+@media(max-width:900px){.hero.home.map.min{min-height:0;padding:110px 0 130px}.hero.home.map.min .hgrid{gap:20px}}
