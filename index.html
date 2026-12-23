@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612231958">
+<link rel="stylesheet" href="styles.css?v=202612232000">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -75,7 +75,7 @@
   </div>
   <div>
     <div class="head one reveal"><div><span class="kicker">From the blog</span><h2>Latest Monday Mastermind.</h2></div></div>
-    <a class="mm reveal" id="mmCard" href="blog.html"><span class="kicker">Monday Mastermind</span><h3>A weekly look at the Ottawa market.</h3><p>Every Monday: the newest Ottawa housing story, what it means for buyers and renters, and the numbers behind it. The first post arrives soon.</p><span class="go">Go to the blog →</span></a>
+    <a class="mm reveal" id="mmCard" href="blog.html"><span class="kicker">Monday Mastermind</span><h3>A weekly look at the Ottawa market.</h3><p>Every Monday: the newest Ottawa housing story, what it means for buyers and renters, and the numbers behind it. The first post arrives soon.</p><span class="go">Go to the blog</span></a>
   </div>
 </div></section>
 
@@ -104,7 +104,7 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612231958"></script>
+<script src="site.js?v=202612232000"></script>
 <script>
 (function(){
 /* path tabs */
@@ -127,7 +127,7 @@ fetch('data/home.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
  const up=(d.dates||[]).filter(x=>new Date(x.date+'T00:00:00')>=today).slice(0,4);const l=document.getElementById('dateList');
  if(l&&up.length)l.innerHTML=up.map(x=>{const t=new Date(x.date+'T00:00:00');return '<li><time datetime="'+esc(x.date)+'"><b>'+M[t.getMonth()]+'</b><i>'+t.getDate()+'</i><small>'+t.getFullYear()+'</small></time><div><h3>'+esc(x.title)+'</h3><p>'+esc(x.note)+'</p><em>'+esc(x.src)+'</em></div></li>';}).join('');
  const p=(d.posts||[])[0],c=document.getElementById('mmCard');
- if(p&&c&&/^blog\/[a-z0-9-]+\.html$/.test(p.url)){c.href=p.url;c.innerHTML='<span class="kicker">Monday Mastermind · '+esc(p.date_text)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p><span class="go">Read this week’s post →</span>';}
+ if(p&&c&&/^blog\/[a-z0-9-]+\.html$/.test(p.url)){c.href=p.url;c.innerHTML='<span class="kicker">Monday Mastermind · '+esc(p.date_text)+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p><span class="go">Read this week’s post</span>';}
 }).catch(()=>{});
 })();
 </script>
