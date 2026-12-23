@@ -49,9 +49,9 @@ let mx = 0, my = 0, ticking = false;
 const frame = () => {
   ticking = false;
   const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
-  hd.classList.toggle('solid', y > 40);
+  const sol = y > 40; if (sol !== hd._sol) { hd._sol = sol; hd.classList.toggle('solid', sol); }
   if (bar) bar.style.transform = 'scaleY(' + (h > 0 ? y / h : 0) + ')';
-  if (!still && innerWidth > 760) for (const el of layers) {
+  if (false) for (const el of layers) {
     const d = +el.dataset.depth;
     el.style.transform = 'translate3d(' + (mx * d * 18) + 'px,' + (y * d * .35 + my * d * 10) + 'px,0)';
   }
@@ -96,7 +96,7 @@ addEventListener('scroll', () => { const t = performance.now(); if (t - lastShow
 setTimeout(showAll, 1200);
 
 /* cards: soft light follows the pointer, slight tilt */
-if (fine && !still) document.querySelectorAll('.card').forEach(c => {
+if (false) document.querySelectorAll('.card').forEach(c => {
   c.addEventListener('pointermove', e => {
     const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
     c.style.setProperty('--mx', x * 100 + '%'); c.style.setProperty('--my', y * 100 + '%');
