@@ -378,3 +378,14 @@ a.post.reveal.in:hover{transform:translateY(-4px)}
 .social a:hover{border-color:var(--lime)}
 .social svg{width:18px;height:18px;fill:none;stroke:var(--lime);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .basis{display:block;font-size:12.5px;color:var(--soft);margin-top:6px;line-height:1.4}
+
+/* ---------- sources ---------- */
+.srcline{font-size:14px;color:var(--soft);margin:0}
+.srcline a{color:var(--accent)}
+.srcgroup{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;margin-top:16px;box-shadow:var(--sh1);scroll-margin-top:110px}
+.srcgroup h2{font-size:20px;margin:0}
+.srcgroup h2 a{color:inherit;text-decoration:none}
+@media print{
+  body:has(.tool) main>section:has(.srcline),body:has(.checklist) main>section:has(.srcline){display:block!important}
+  .srcline a::after{content:" (" attr(href) ")";font-size:8.5pt;color:#585b6b;word-break:break-all}
+}
