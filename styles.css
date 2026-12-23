@@ -407,3 +407,33 @@ footer{padding:56px 0 32px}
   .hero.inner{padding:112px 0 96px}
   .lift{margin-top:-64px}
 }
+
+/* ---------- main menu with dropdowns ---------- */
+.nv{list-style:none;margin:0;padding:0;display:flex;gap:4px;align-items:center}
+.nv>li{position:relative}
+.nv .top{display:inline-flex;align-items:center;gap:6px;text-decoration:none;padding:9px 13px;border-radius:12px;opacity:.85;background:none;border:0;color:inherit;font:inherit;cursor:pointer;transition:background .25s,opacity .25s}
+.nv .top:hover,.nv .dd.open>.top{opacity:1;background:rgba(255,255,255,.1)}
+.nv .top[aria-current],.nv .dd.cur>.top{opacity:1;background:rgba(255,255,255,.14)}
+header.solid .nv .top:hover,header.solid .nv .dd.open>.top,header.solid .nv .top[aria-current],header.solid .nv .dd.cur>.top{background:var(--bg2)}
+.nv .top svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.nv .dd.open>.top svg{transform:rotate(180deg)}
+.ddp{position:absolute;top:calc(100% + 12px);left:50%;transform:translate(-50%,6px);min-width:340px;padding:10px;border-radius:18px;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:var(--sh3);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;z-index:50}
+.ddp::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.nv .dd.open>.ddp{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.ddg{display:grid;gap:2px}
+.ddp a{display:grid;gap:2px;padding:11px 14px;border-radius:12px;text-decoration:none;color:inherit}
+.ddp a b{font-weight:600;font-size:15px}
+.ddp a span{font-size:13px;color:var(--soft)}
+.ddp a:hover,.ddp a:focus-visible,.ddp a[aria-current]{background:var(--bg2)}
+.ddp a[aria-current] b{color:var(--accent)}
+@media(min-width:1001px) and (hover:hover){ .nv .dd:hover>.ddp{opacity:1;visibility:visible;transform:translate(-50%,0)} .nv .dd:hover>.top svg{transform:rotate(180deg)} }
+@media(max-width:1000px){
+ nav .nv{flex-direction:column;align-items:stretch;gap:2px}
+ nav .nv .top{width:100%;justify-content:space-between;padding:14px;font-size:17px;opacity:1}
+ nav .nv .top:hover,nav .nv .top[aria-current],nav .nv .dd.cur>.top,nav .nv .dd.open>.top{background:var(--bg2)}
+ .ddp{position:static;transform:none;min-width:0;box-shadow:none;border:0;padding:0 0 6px 10px;background:none;display:none;opacity:1;visibility:visible}
+ .ddp::before{content:none}
+ .nv .dd.open>.ddp{display:block;transform:none}
+ nav{max-height:calc(100svh - 100px);overflow:auto}
+}
+.ddp a{opacity:1}

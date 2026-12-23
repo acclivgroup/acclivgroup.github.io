@@ -25,6 +25,21 @@ if (menu) menu.addEventListener('click', () => {
   menu.textContent = open ? '×' : '☰';
 });
 
+/* dropdown menus: click or tap, hover on desktop (CSS), keyboard and Esc */
+const dds = [...document.querySelectorAll('.nv .dd')];
+const closeAll = except => dds.forEach(d => { if (d !== except) { d.classList.remove('open'); d.querySelector('button').setAttribute('aria-expanded', 'false'); } });
+dds.forEach(d => {
+  const b = d.querySelector('button');
+  b.addEventListener('click', e => { e.stopPropagation(); const o = !d.classList.contains('open'); closeAll(d); d.classList.toggle('open', o); b.setAttribute('aria-expanded', o); });
+  d.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { d.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); b.focus(); }
+    if (e.key === 'ArrowDown' && document.activeElement === b) { e.preventDefault(); d.classList.add('open'); b.setAttribute('aria-expanded', 'true'); const f = d.querySelector('.ddp a'); if (f) f.focus(); }
+  });
+  d.addEventListener('focusout', e => { if (!d.contains(e.relatedTarget)) { d.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); } });
+});
+document.addEventListener('click', e => { if (!e.target.closest('.nv')) closeAll(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && hd.classList.contains('open')) { hd.classList.remove('open'); menu.setAttribute('aria-expanded', false); menu.textContent = '☰'; menu.focus(); } });
+
 /* scroll-linked: solid header, ascent line, parallax layers, step path */
 const bar = document.querySelector('.ascent i');
 const layers = [...document.querySelectorAll('[data-depth]')];
