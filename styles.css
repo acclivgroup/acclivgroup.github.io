@@ -523,3 +523,10 @@ input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;
 .pmap .fine{margin:10px 4px 0}
 @media print{#start,#week,#dates,#areas{display:none!important}}
 @media(max-width:560px){.ptabs{flex-direction:column}.ptabs button{flex:0 0 auto;min-height:48px}}
+
+/* ---------- home banner: one column, contour art fills the right ---------- */
+.hero.home .hgrid{grid-template-columns:minmax(0,1fr)}
+.hero.home .hgrid>div{max-width:760px}
+.hero.home{min-height:min(88svh,820px)}
+.hero.home .topo{opacity:.3}
+@media(max-width:760px){.hero.home{min-height:0}.hero.home .topo{opacity:.18}}
