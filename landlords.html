@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612240105">
+<link rel="stylesheet" href="styles.css?v=202612240108">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -65,7 +65,7 @@
         <div><label for="nDate">Day it is given</label><input id="nDate" type="date"></div>
       </div>
       <div class="row">
-        <div><label for="nHow">How it is given</label><select id="nHow"><option value="hand">By hand or in the mail slot</option><option value="mail">By mail (counts as given 5 days later)</option></select></div>
+        <div><label for="nHow">How it is given</label><select id="nHow"><option value="hand">By hand or in the mail slot</option><option value="mail">By mail (counts as given 5 days later)</option><option value="courier">By courier (add one business day)</option></select></div>
         <div><label for="nRent">Monthly rent (for compensation)</label><input id="nRent" inputmode="numeric" value="2,100"></div>
       </div>
       <p class="fine">Assumes a monthly tenancy with rent due on the 1st, so a rental period ends on the last day of the month. A fixed-term lease can only end at the end of its term. Nothing you type leaves your browser.</p>
@@ -82,13 +82,14 @@
       <div class="sharebar"><button type="button" class="prbtn" onclick="window.print()">Print results or save as PDF</button></div>
     </div>
   </div>
+  <p class="fine" style="margin-top:12px">These are estimates from the general rules, not legal advice. Your lease, a fixed term or an order can change the dates. Check with the <a href="https://tribunalsontario.ca/ltb/" target="_blank" rel="noopener">Landlord and Tenant Board</a> before you rely on them.</p>
 </div></section>
 <section class="tight"><div class="wrap">
   <div class="head reveal"><div><span class="kicker">The forms</span><h2>The notices you are most likely to use.</h2></div><p>Each one has its own form from the Landlord and Tenant Board. Use the current form, fill in every date, and keep a copy and a note of how and when you gave it.</p></div>
   <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
     <div class="card reveal"><h3>N1: rent increase</h3><p>At least 90 days’ written notice, and at least 12 months since the last increase or since the tenant moved in. The 2027 guideline is 1.9% for units it covers.</p></div>
-    <div class="card reveal" style="--d:.08s"><h3>N4: rent not paid</h3><p>For a monthly tenancy, the termination date is at least 14 days after the notice is given. The notice is void if the tenant pays everything owed by that date.</p></div>
-    <div class="card reveal" style="--d:.16s"><h3>N12: own use</h3><p>For you, close family or a caregiver to move in. At least 60 days, ending on the last day of a rental period or term, plus one month’s rent. For notices given from September 21, 2026 with at least 120 days, that payment isn’t required.</p></div>
+    <div class="card reveal" style="--d:.08s"><h3>N4: rent not paid</h3><p>For a notice given on or after September 21, 2026, the termination date is at least 7 days after it is given (it was 14 days before). The notice is void if the tenant pays everything owed by that date.</p></div>
+    <div class="card reveal" style="--d:.16s"><h3>N12: own use</h3><p>For you, close family or a caregiver to move in. At least 60 days, ending on the last day of a rental period or term, plus one month’s rent. For notices given from September 21, 2026 with at least 120 days, that payment isn’t required, except when a buyer is the one moving in.</p></div>
     <div class="card reveal" style="--d:.24s"><h3>N13: demolition or major repairs</h3><p>At least 120 days, ending on the last day of a period or term. Compensation is one month’s rent in a building of fewer than five units, three months’ in five or more.</p></div>
   </div>
 </div></section>
@@ -135,22 +136,23 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612240105"></script>
+<script src="site.js?v=202612240108"></script>
 <script>
 (function(){const $=id=>document.getElementById(id),num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0,money=n=>'$'+Math.round(n).toLocaleString('en-CA');
 const M=['January','February','March','April','May','June','July','August','September','October','November','December'],fmt=d=>M[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear();
-const T={N1:{days:90,end:false,label:'Earliest date the increase can start',min:'90 days'},N4:{days:14,end:false,label:'Earliest termination date',min:'14 days'},
+const T={N1:{days:90,end:false,label:'Earliest date the increase can start',min:'90 days'},N4:{days:7,end:false,label:'Earliest termination date',min:'7 days'},
  N12:{days:60,end:true,label:'Earliest termination date',min:'60 days, to the end of a rental period'},N12L:{days:120,end:true,label:'Earliest termination date',min:'120 days, to the end of a rental period'},
  N13:{days:120,end:true,label:'Earliest termination date',min:'120 days, to the end of a rental period'},N9:{days:60,end:true,label:'Earliest date the tenant can leave',min:'60 days, to the end of a rental period'}};
 const t0=new Date();$('nDate').value=t0.getFullYear()+'-'+String(t0.getMonth()+1).padStart(2,'0')+'-'+String(t0.getDate()).padStart(2,'0');
 function run(){const k=$('nType').value,c=T[k],v=$('nDate').value,rent=num($('nRent').value);if(!v)return;
- const g=new Date(v+'T00:00:00');if($('nHow').value==='mail')g.setDate(g.getDate()+5);
- let d=new Date(g);d.setDate(d.getDate()+c.days);
+ const g=new Date(v+'T00:00:00');if($('nHow').value==='mail')g.setDate(g.getDate()+5);if($('nHow').value==='courier'){g.setDate(g.getDate()+1);while(g.getDay()===0||g.getDay()===6)g.setDate(g.getDate()+1);}
+ let days=c.days,minTxt=c.min;if(k==='N4'&&g<new Date(2026,8,21)){days=14;minTxt='14 days (notice given before September 21, 2026)'}
+ let d=new Date(g);d.setDate(d.getDate()+days);
  if(c.end){d=new Date(d.getFullYear(),d.getMonth()+1,0);}
- $('nLabel').textContent=c.label;$('nOut').textContent=fmt(d);$('nGiven').textContent=fmt(g);$('nMin').textContent=c.min;
+ $('nLabel').textContent=c.label;$('nOut').textContent=fmt(d);$('nGiven').textContent=fmt(g);$('nMin').textContent=minTxt;
  let comp='None',note='';
  if(k==='N12'){comp=money(rent)+' (one month)';note='Pay it by the termination date, or offer another unit the tenant accepts.'}
- if(k==='N12L'){const cut=new Date(2026,8,21);comp=g>=cut?'None required':money(rent)+' (one month)';note=g>=cut?'From September 21, 2026, an N12 with at least 120 days’ notice needs no compensation.':'Before September 21, 2026, one month’s rent is still owed.'}
+ if(k==='N12L'){const cut=new Date(2026,8,21);comp=g>=cut?'None required':money(rent)+' (one month)';note=g>=cut?'From September 21, 2026, an N12 with at least 120 days’ notice needs no compensation, unless a buyer is the one moving in.':'Before September 21, 2026, one month’s rent is still owed.'}
  if(k==='N13'){comp=money(rent)+' or '+money(rent*3);note='One month’s rent in a building of fewer than five units, three months’ in five or more.'}
  if(k==='N1'){note='At least 12 months must have passed since the last increase or move-in. Check the amount with the rent increase checker.'}
  if(k==='N4'){note='The notice is void if the tenant pays all the rent owed by the termination date.'}
