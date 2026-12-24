@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612240051">
+<link rel="stylesheet" href="styles.css?v=202612240055">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +43,7 @@
     <div>
       <a class="crumb rise" href="index.html">Home</a><span class="rise" style="animation-delay:.1s;display:inline-block;margin-left:14px"><span class="kicker">Renting</span></span>
       <h1 class="rise" style="animation-delay:.2s">Renting in Ontario, the basics.</h1>
-      <p class="lead rise" style="animation-delay:.35s">Ontario rules give tenants and landlords a clear starting point. These cover the questions that come up most.</p>
+      <p class="lead rise" style="animation-delay:.35s">Your rights, a check for any rent increase, and rentals by area, all in one place.</p>
       
     </div>
   </div>
@@ -54,6 +54,35 @@
   <div class="fact reveal" style="--d:.08s"><h3>Deposits</h3><p>A landlord can ask for a rent deposit of up to one month's rent, used for your last month, and must pay interest on it each year. Damage deposits aren't allowed, though a refundable key deposit is.</p></div>
   <div class="fact reveal" style="--d:.16s"><h3>Rent increases</h3><p>The 2027 guideline is 1.9%, down from 2.1% in 2026. It applies to most units first occupied before November 15, 2018, once a year, with 90 days' written notice.</p></div>
 </div></div></section>
+<section class="tight" id="checker"><div class="wrap">
+  <div class="head reveal"><div><span class="kicker">Rent increase checker</span><h2>Is your increase allowed?</h2></div><p>Enter your rent and when it last went up. See the earliest date it can rise again, the latest date notice can arrive, and the most it can go up under Ontario’s guideline.</p></div>
+  <div class="tool reveal">
+    <div class="fields">
+      <div class="row">
+        <div><label for="tRent">Your rent now, per month</label><input id="tRent" inputmode="numeric" value="2,100"></div>
+        <div><label for="tLast">Last increase, or the month you moved in</label><input id="tLast" type="month" value="2026-03"></div>
+      </div>
+      <div class="row">
+        <div><label for="tExempt">When was the unit first lived in?</label><select id="tExempt"><option value="before">Before November 15, 2018</option><option value="after">On or after November 15, 2018</option><option value="unsure">Not sure</option></select></div>
+        <div><label for="tNew">New rent you were offered (optional)</label><input id="tNew" inputmode="numeric" placeholder="$0"></div>
+      </div>
+      <p class="fine">Uses Ontario’s guidelines of 2.5% for 2025, 2.1% for 2026 and 1.9% for 2027, the 12-month rule and the 90-day written notice rule. Nothing you type leaves your browser.</p>
+    </div>
+    <div class="out" aria-live="polite">
+      <small style="margin:0 0 6px">The most your rent can rise to</small>
+      <div class="big" id="tOut">$0</div>
+      <div class="bars">
+        <div class="b"><span>Earliest the increase can start</span><span id="tWhen">-</span></div>
+        <div class="b"><span>Written notice needed by</span><span id="tNotice">-</span></div>
+        <div class="b"><span>Guideline that applies</span><span id="tG">-</span></div>
+        <div class="b"><span>Interest on a last month’s deposit this year</span><span id="tInt">-</span></div>
+      </div>
+      <p class="warn" id="tWarn" hidden></p>
+      <p class="saveout" id="tNote"></p>
+      <div class="sharebar"><button type="button" class="prbtn" onclick="window.print()">Print results or save as PDF</button></div>
+    </div>
+  </div>
+</div></section>
 <section class="tight"><div class="wrap two">
   <div class="reveal"><span class="kicker">Your rights, briefly</span><h2 style="margin-top:14px">What a landlord can and can't ask for.</h2>
     <p class="prose" style="margin-top:18px">Ontario's Residential Tenancies Act covers most rentals, and the Landlord and Tenant Board settles disputes. These come up most often.</p></div>
@@ -74,6 +103,23 @@
     <li>Who handles repairs, and how do you report one?</li>
     <li>Was the unit first occupied before or after November 15, 2018?</li>
   </ul>
+</div></section>
+<section class="tight"><div class="wrap two">
+  <div class="reveal"><span class="kicker">Move-in day</span><h2 style="margin-top:14px">Keep a record from day one.</h2>
+    <p class="prose" style="margin-top:18px">Most disputes at the end of a tenancy come down to what the unit looked like at the start. Ten minutes on move-in day settles that.</p>
+    <p style="margin-top:18px"><a class="btn" href="https://www.ontario.ca/page/guide-ontarios-standard-lease" target="_blank" rel="noopener">Read Ontario’s Standard Lease guide</a></p></div>
+  <ul class="ticks reveal" style="--d:.1s">
+    <li>Take dated photos or a video of every room, including floors, walls, windows and appliances.</li>
+    <li>Test the taps, toilet, stove, fridge, heating and every smoke and carbon monoxide alarm.</li>
+    <li>Note the hydro, water and gas meter readings if they are in your name.</li>
+    <li>Get the number of keys and fobs you received in writing.</li>
+    <li>Ask for a receipt for each rent payment. A landlord must give one free if you ask.</li>
+    <li>Keep the landlord’s legal name and address for notices, which the Standard Lease lists.</li>
+  </ul>
+</div></section>
+<section class="tight" id="find"><div class="wrap">
+  <div class="head reveal"><div><span class="kicker">Find a place</span><h2>Rentals by area.</h2></div><p>Each button opens a map of current rentals on REALTOR.ca in a new tab. Listings stay there, not on this site. Read about an area first, or go straight to the map.</p></div>
+  <div class="rentgrid reveal"><div class="rentcell"><a class="rname" href="neighbourhoods/kanata.html">Kanata</a><a class="btn line small" href="https://www.realtor.ca/map#ZoomLevel=13&Center=45.3088%2C-75.9100&Sort=6-D&PropertyTypeGroupID=1&TransactionTypeId=3&PropertySearchTypeId=0&Currency=CAD" target="_blank" rel="noopener" aria-label="Rentals in Kanata on REALTOR.ca">See rentals</a></div><div class="rentcell"><a class="rname" href="neighbourhoods/stittsville.html">Stittsville</a><a class="btn line small" href="https://www.realtor.ca/map#ZoomLevel=14&Center=45.2600%2C-75.9220&Sort=6-D&PropertyTypeGroupID=1&TransactionTypeId=3&PropertySearchTypeId=0&Currency=CAD" target="_blank" rel="noopener" aria-label="Rentals in Stittsville on REALTOR.ca">See rentals</a></div><div class="rentcell"><a class="rname" href="neighbourhoods/barrhaven.html">Barrhaven</a><a class="btn line small" href="https://www.realtor.ca/map#ZoomLevel=14&Center=45.2740%2C-75.7370&Sort=6-D&PropertyTypeGroupID=1&TransactionTypeId=3&PropertySearchTypeId=0&Currency=CAD" target="_blank" rel="noopener" aria-label="Rentals in Barrhaven on REALTOR.ca">See rentals</a></div><div class="rentcell"><a class="rname" href="neighbourhoods/westboro.html">Westboro</a><a class="btn line small" href="https://www.realtor.ca/map#ZoomLevel=15&Center=45.3910%2C-75.7530&Sort=6-D&PropertyTypeGroupID=1&TransactionTypeId=3&PropertySearchTypeId=0&Currency=CAD" target="_blank" rel="noopener" aria-label="Rentals in Westboro on REALTOR.ca">See rentals</a></div><div class="rentcell"><a class="rname" href="neighbourhoods/glebe.html">The Glebe</a><a class="btn line small" href="https://www.realtor.ca/map#ZoomLevel=15&Center=45.4010%2C-75.6880&Sort=6-D&PropertyTypeGroupID=1&TransactionTypeId=3&PropertySearchTypeId=0&Currency=CAD" target="_blank" rel="noopener" aria-label="Rentals in The Glebe on REALTOR.ca">See rentals</a></div><div class="rentcell"><a class="rname" href="neighbourhoods/orleans.html">Orléans</a><a class="btn line small" href="https://www.realtor.ca/map#ZoomLevel=14&Center=45.4600%2C-75.5100&Sort=6-D&PropertyTypeGroupID=1&TransactionTypeId=3&PropertySearchTypeId=0&Currency=CAD" target="_blank" rel="noopener" aria-label="Rentals in Orléans on REALTOR.ca">See rentals</a></div></div>
 </div></section>
 <section><div class="wrap"><p class="srcline reveal">Figures checked December 2026 · <a href="sources.html#renting">Sources for this page</a></p></div></section>
 <section class="rel"><div class="wrap"><div class="head reveal"><div><span class="kicker">Keep going</span><h2>Related tools and guides.</h2></div></div><div class="cards"><a class="card reveal" style="--d:0.00s" href="neighbourhoods.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-6-6.2-6-11a6 6 0 0 1 12 0c0 4.8-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/></svg></span><h3>Ottawa neighbourhoods</h3><p>A first look at six parts of the city and what sets each apart.</p><span class="go">Explore areas</span></a><a class="card reveal" style="--d:0.08s" href="buying-guide.html"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2 2M14 9l2 2"/></svg></span><h3>Buying in six steps</h3><p>The usual path from pre-approval to closing day, in plain language.</p><span class="go">Read the guide</span></a><a class="card reveal" style="--d:0.16s" href="rent-vs-buy.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><h3>Rent or buy?</h3><p>Compare renting and buying over the years you plan to stay, with your own assumptions.</p><span class="go">Compare</span></a></div></div></section>
@@ -97,8 +143,30 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612240051"></script>
+<script src="site.js?v=202612240055"></script>
 
 
+<script>
+(function(){const $=id=>document.getElementById(id),num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0,money=n=>'$'+Math.round(n).toLocaleString('en-CA');
+const G={2025:2.5,2026:2.1,2027:1.9},M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const fmt=d=>M[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear();
+function run(){const rent=num($('tRent').value),lv=$('tLast').value,ex=$('tExempt').value,nw=num($('tNew').value),w=$('tWarn'),note=$('tNote');w.hidden=true;note.textContent='';
+ if(!rent||!lv){$('tOut').textContent='-';return}
+ const [y,m]=lv.split('-').map(Number);let start=new Date(y,m-1+12,1);const today=new Date();today.setHours(0,0,0,0);
+ const soonest=new Date(today);soonest.setDate(soonest.getDate()+90);if(start<soonest)start=soonest;
+ const notice=new Date(start);notice.setDate(notice.getDate()-90);
+ $('tWhen').textContent=fmt(start);$('tNotice').textContent=fmt(notice);
+ const yr=start.getFullYear(),g=G[yr];
+ if(ex==='after'){$('tOut').textContent='No cap';$('tG').textContent='Does not apply';$('tInt').textContent=G[today.getFullYear()]?money(rent*G[today.getFullYear()]/100):'-';
+  note.textContent='Units first lived in on or after November 15, 2018 have no limit on the amount. The 12-month rule and 90 days of written notice still apply.';return}
+ if(g===undefined){$('tOut').textContent='Not set yet';$('tG').textContent=yr+': not announced';note.textContent='Ontario announces each year’s guideline by August 31 of the year before. Check back then.';}
+ else{const max=rent*(1+g/100);$('tOut').textContent=money(max);$('tG').textContent=g+'% for '+yr;
+  if(nw&&nw>max+0.5){w.hidden=false;w.textContent='The offer of '+money(nw)+' is above the guideline. A landlord needs approval from the Landlord and Tenant Board to go higher, so ask what the increase is based on.'}
+  else if(nw){note.textContent='The offer of '+money(nw)+' is within the guideline.'}}
+ const gi=G[today.getFullYear()];$('tInt').textContent=gi?money(rent*gi/100)+' on '+money(rent):'-';
+ if(ex==='unsure'){note.textContent=(note.textContent?note.textContent+' ':'')+'If the unit was first lived in on or after November 15, 2018, there is no cap on the amount. Your landlord can tell you.'}
+}
+['tRent','tLast','tExempt','tNew'].forEach(id=>$(id).addEventListener('input',run));run();})();
+</script>
 </body>
 </html>
