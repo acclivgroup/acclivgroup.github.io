@@ -704,3 +704,5 @@ section.lift{padding-top:0;margin-top:calc(-1 * var(--s6))}
 .crumbnow{font-size:14px;font-weight:600;color:var(--lime)}
 .hero h1{margin-bottom:var(--s3)}
 .hero .lead{margin-top:0}
+/* a light section that follows a blue band gets its full top gap */
+.onblue + section.tight,.onblue + section.opener{padding-top:var(--sec)}
