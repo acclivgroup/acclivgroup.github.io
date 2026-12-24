@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612232034">
+<link rel="stylesheet" href="styles.css?v=202612240022">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -95,7 +95,7 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612232034"></script>
+<script src="site.js?v=202612240022"></script>
 <script>
 (function(){
 /* path tabs */
@@ -124,13 +124,6 @@ fetch('data/home.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
 </script>
 
 <script>
-(function(){const m=document.querySelector('.hmap');if(m&&'IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>m.classList.toggle('off',!e.isIntersecting))).observe(m);})();
-(function(){const el=document.getElementById('rotWord');if(!el)return;
-el.innerHTML='home';
-if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-const words=['home','buying','renting','moving'];let i=0;
-setInterval(()=>{if(document.hidden)return;el.classList.add('out');
-setTimeout(()=>{i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');el.classList.add('pre');void el.offsetWidth;el.classList.remove('pre');},300);},2800);})();
 </script>
 </body>
 </html>

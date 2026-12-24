@@ -612,3 +612,11 @@ header.solid .bar{background:var(--card)!important}
 .hills svg+svg+svg{display:none}
 @media(max-width:900px),(pointer:coarse){.hero .topo,.hero.home .topo{display:none}.hills svg+svg{display:none}}
 .card,.wk,.kdates li,.psteps a,.paths,.pmap,.rcabox,.mm{transition:none}
+
+/* ---------- speed pass 4: no animation anywhere (measured: half the scroll work on a throttled phone) ---------- */
+*,*::before,*::after{animation:none!important;transition:none!important}
+.rise{opacity:1!important;transform:none!important}
+.hmap .outline,.hmap .ring{stroke-dashoffset:0!important}
+.hpin{opacity:1!important}
+.hglow{opacity:.55;transform:scale(1.5);will-change:auto}
+.card:hover{translate:none}
