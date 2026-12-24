@@ -668,3 +668,39 @@ header.solid .bar{background:var(--card)!important}
 .ttable th,.ttable td{padding:10px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
 .ttable th:first-child,.ttable td:first-child{text-align:left}
 .ttable th{font-size:13px;color:var(--soft);font-weight:600}
+
+/* ================= one spacing scale (Dec 24): 8 / 16 / 24 / 32 / 48 / 72 ================= */
+:root{--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:72px;--sec:var(--s6)}
+@media(max-width:760px){:root{--sec:var(--s5)}}
+section{padding:var(--sec) 0}
+section.tight{padding-top:0}
+section.lift{padding-top:0;margin-top:calc(-1 * var(--s6))}
+@media(max-width:760px){section.lift{margin-top:calc(-1 * var(--s5))}}
+.rel{padding-top:0}
+.ctab{padding-top:0;padding-bottom:var(--sec)}
+.head{margin-bottom:var(--s4);gap:var(--s2) var(--s5)}
+.head h2,.two h2{margin-top:0}
+.head.one{margin-bottom:var(--s3)}
+.cards,.facts,.newlist,.rentgrid,.tcharts,.week,.kdates,.terms{gap:var(--s3)}
+@media(max-width:760px){.cards,.facts,.newlist,.rentgrid,.tcharts,.week,.terms{gap:var(--s2)}}
+.card,.fact{padding:var(--s3)}
+.tool{padding:var(--s4);gap:var(--s4)}
+@media(max-width:760px){.tool{padding:var(--s3);gap:var(--s3)}}
+.out{padding:var(--s4)}
+@media(max-width:760px){.out{padding:var(--s3)}}
+.two{gap:var(--s3) var(--s6)}
+.two .prose,.two .prose[style]{margin-top:var(--s2)!important}
+.two p[style*="margin-top:18px"]{margin-top:var(--s3)!important}
+.ticks li{margin-bottom:var(--s2)}
+.row{gap:var(--s2);margin-bottom:var(--s2)}
+.sharebar{margin-top:var(--s3);gap:var(--s1) var(--s2)}
+.nextstep{margin-top:var(--s3)}
+.savebox{margin-top:var(--s3);padding:var(--s3)}
+.cta{padding:var(--s5)}
+@media(max-width:760px){.cta{padding:var(--s4) var(--s3)}}
+.srcline{margin:0}
+.ttable{margin-top:var(--s3)}
+.tlead{font-size:17px;color:var(--soft);max-width:46em;margin:0 0 var(--s3)}
+.crumbnow{font-size:14px;font-weight:600;color:var(--lime)}
+.hero h1{margin-bottom:var(--s3)}
+.hero .lead{margin-top:0}
