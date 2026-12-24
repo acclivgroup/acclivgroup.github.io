@@ -625,3 +625,12 @@ header.solid .bar{background:var(--card)!important}
 .hglow{animation:hglow2 2.4s ease-out infinite!important;animation-delay:var(--d,0s)!important;will-change:transform,opacity}
 .hmap.off .hglow{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.hglow{animation:none!important;opacity:.55;transform:scale(1.5)}}
+
+/* ---------- tools hand off to each other; savings planner ---------- */
+.nextstep{width:100%;margin-top:18px}
+.savebox{margin-top:20px;padding:18px 18px 6px;border-radius:18px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.savebox h3{font-size:16px;margin:0 0 10px;color:#fff}
+.savebox label{color:rgba(235,238,255,.8)}
+.saveout{font-size:15px;line-height:1.5;color:#fff;min-height:1.5em}
+.cklink{margin-left:6px;font-size:14px;font-weight:600;white-space:nowrap}
+@media print{.nextstep,.savebox .row{display:none}}
