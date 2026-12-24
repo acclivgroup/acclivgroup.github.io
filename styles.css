@@ -620,3 +620,8 @@ header.solid .bar{background:var(--card)!important}
 .hpin{opacity:1!important}
 .hglow{opacity:.55;transform:scale(1.5);will-change:auto}
 .card:hover{translate:none}
+
+/* the one animation kept: the map dots pulse (transform and opacity only, own layer, paused off screen) */
+.hglow{animation:hglow2 2.4s ease-out infinite!important;animation-delay:var(--d,0s)!important;will-change:transform,opacity}
+.hmap.off .hglow{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.hglow{animation:none!important;opacity:.55;transform:scale(1.5)}}
