@@ -642,3 +642,5 @@ header.solid .bar{background:var(--card)!important}
 .rentcell .rname:hover{color:var(--blue)}
 .btn.small{min-height:40px;padding:0 14px;font-size:14px}
 .rentcell .btn.line{color:var(--blue);border-color:rgba(29,51,184,.3)}
+.icslink{display:inline-block;margin-top:8px;font-size:13px;font-weight:600}
+.onblue .head p a{color:var(--lime)}

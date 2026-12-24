@@ -4,7 +4,7 @@
     "note": "Latest published figures. Checked December 23, 2026.",
     "items": [
       {"label": "Average sale price", "value": "$668,321", "note": "November 2026, down 1.7% from a year earlier", "src": "OREB"},
-      {"label": "Bank of Canada rate", "value": "2.75%", "note": "Raised by 0.25 on December 9, 2026", "src": "Bank of Canada"},
+      {"label": "Bank of Canada rate", "value": "2.75%", "note": "Up 0.25 percentage points on December 9, 2026", "src": "Bank of Canada"},
       {"label": "Homes for sale", "value": "4,009", "note": "Active listings, November 2026, up 5.8%", "src": "OREB"},
       {"label": "Months of inventory", "value": "4.7", "note": "November 2026, balanced and leaning to buyers", "src": "OREB"}
     ]

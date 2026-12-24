@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612240055">
+<link rel="stylesheet" href="styles.css?v=202612240057">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,7 +51,7 @@
 </section>
 <section class="onblue lift" id="week"><div class="wrap">
   <div class="head reveal"><div><span class="kicker">Ottawa this week</span><h2>This week’s four figures.</h2></div><p>The latest published figures for Ottawa’s resale market and the Bank of Canada rate. Updated every week from the bodies that publish them.</p></div>
-  <div class="week reveal" id="weekItems"><div class="wk"><small>Average sale price</small><b>$668,321</b><span>November 2026, down 1.7% from a year earlier</span><em>OREB</em></div><div class="wk"><small>Bank of Canada rate</small><b>2.75%</b><span>Raised by 0.25 on December 9, 2026</span><em>Bank of Canada</em></div><div class="wk"><small>Homes for sale</small><b>4,009</b><span>Active listings, November 2026, up 5.8%</span><em>OREB</em></div><div class="wk"><small>Months of inventory</small><b>4.7</b><span>November 2026, balanced and leaning to buyers</span><em>OREB</em></div></div><p class="fine wknote" id="weekNote">Latest published figures. Checked December 23, 2026. <a href="sources.html#home">Sources</a></p>
+  <div class="week reveal" id="weekItems"><div class="wk"><small>Average sale price</small><b>$668,321</b><span>November 2026, down 1.7% from a year earlier</span><em>OREB</em></div><div class="wk"><small>Bank of Canada rate</small><b>2.75%</b><span>Up 0.25 percentage points on December 9, 2026</span><em>Bank of Canada</em></div><div class="wk"><small>Homes for sale</small><b>4,009</b><span>Active listings, November 2026, up 5.8%</span><em>OREB</em></div><div class="wk"><small>Months of inventory</small><b>4.7</b><span>November 2026, balanced and leaning to buyers</span><em>OREB</em></div></div><p class="fine wknote" id="weekNote">Latest published figures. Checked December 23, 2026. <a href="sources.html#home">Sources</a></p>
 </div></section>
 <section id="read"><div class="wrap">
   <div class="head reveal"><div><span class="kicker">How to read them</span><h2>What each number tells you.</h2></div></div>
@@ -62,9 +62,31 @@
     <div class="card reveal" style="--d:.24s"><h3>Months of inventory</h3><p>How long the homes for sale would last at the current pace of sales. A lower number points to a seller’s market, a higher one to a buyer’s market.</p></div>
   </div>
 </div></section>
+<section class="tight" id="rates"><div class="wrap">
+  <div class="head reveal"><div><span class="kicker">Rate change, in dollars</span><h2>What a rate move costs you.</h2></div><p>Rates move in steps of a quarter point. Enter your mortgage to see what each step up or down does to the monthly payment.</p></div>
+  <div class="tool reveal">
+    <div class="fields">
+      <div class="row">
+        <div><label for="xBal">Mortgage balance</label><input id="xBal" inputmode="numeric" value="450,000"></div>
+        <div><label for="xRate">Your rate now (%)</label><input id="xRate" inputmode="decimal" value="4.29"></div>
+      </div>
+      <div class="row">
+        <div><label for="xAm">Years left to pay</label><select id="xAm"><option>15</option><option>20</option><option selected>25</option><option>30</option></select></div>
+        <div></div>
+      </div>
+      <p class="fine">Uses semi-annual compounding, as fixed-rate mortgages in Canada do. A variable payment changes with the lender’s prime rate, which usually moves with the Bank of Canada. A fixed rate changes only at renewal. Nothing you type leaves your browser.</p>
+    </div>
+    <div class="out" aria-live="polite">
+      <small style="margin:0 0 6px">Monthly payment now</small>
+      <div class="big" id="xOut">$0</div>
+      <div class="bars" id="xBars"></div>
+    </div>
+  </div>
+</div></section>
 <section id="dates"><div class="wrap kgrid">
   <div>
     <div class="head one reveal"><div><span class="kicker">Key dates</span><h2>Coming up.</h2></div></div>
+    <p style="margin:0 0 16px"><a class="btn small" id="icsAll" href="#dates">Add all dates to your calendar</a></p>
     <ul class="kdates reveal"><li><time datetime="2026-12-31"><b>Dec</b><i>31</i><small>2026</small></time><div><h3>FHSA contributions for 2026</h3><p>Last day for contributions to count toward your 2026 deduction.</p><em>CRA</em></div></li><li><time datetime="2027-01-01"><b>Jan</b><i>1</i><small>2027</small></time><div><h3>2027 rent increase guideline</h3><p>Most Ontario rents can rise by up to 1.9% in 2027.</p><em>Ontario</em></div></li><li><time datetime="2027-01-27"><b>Jan</b><i>27</i><small>2027</small></time><div><h3>Bank of Canada rate decision</h3><p>Next announcement, at 9:45 a.m. ET.</p><em>Bank of Canada</em></div></li><li><time datetime="2027-03-01"><b>Mar</b><i>1</i><small>2027</small></time><div><h3>RRSP deadline for 2026</h3><p>Last day for RRSP contributions to count for the 2026 tax year.</p><em>CRA</em></div></li><li><time datetime="2027-03-03"><b>Mar</b><i>3</i><small>2027</small></time><div><h3>Bank of Canada rate decision</h3><p>Announcement at 9:45 a.m. ET.</p><em>Bank of Canada</em></div></li><li><time datetime="2027-04-28"><b>Apr</b><i>28</i><small>2027</small></time><div><h3>Bank of Canada rate decision</h3><p>Announcement at 9:45 a.m. ET.</p><em>Bank of Canada</em></div></li></ul>
   </div>
   <div>
@@ -94,7 +116,7 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612240055"></script>
+<script src="site.js?v=202612240057"></script>
 <script>
 (function(){
 /* path tabs */
@@ -122,5 +144,23 @@ fetch('data/home.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
 })();
 </script>
 
+<script>
+(function(){const $=id=>document.getElementById(id),num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0,money=n=>'$'+Math.round(n).toLocaleString('en-CA');
+const pmt=(P,r,n)=>{if(P<=0)return 0;if(r<=0)return P/n;const i=Math.pow(1+r/2,1/6)-1;return P*i/(1-Math.pow(1+i,-n))};
+function run(){const P=num($('xBal').value),r=num($('xRate').value)/100,n=num($('xAm').value)*12;if(!P||!n){$('xOut').textContent='-';$('xBars').innerHTML='';return}
+ const base=pmt(P,r,n);$('xOut').textContent=money(base);
+ $('xBars').innerHTML=[-.005,-.0025,.0025,.005,.01].map(d=>{const rr=Math.max(0,r+d),v=pmt(P,rr,n),df=v-base;return '<div class="b"><span>At '+(rr*100).toFixed(2)+'% ('+(d>0?'+':'')+(d*100).toFixed(2)+')</span><span>'+money(v)+' <small style="display:inline;opacity:.8">'+(df>0?'+':'−')+money(Math.abs(df)).replace('$','$')+'</small></span></div>'}).join('');}
+['xBal','xRate','xAm'].forEach(id=>$(id).addEventListener('input',run));run();
+/* add key dates to a calendar */
+const pad=n=>String(n).padStart(2,'0');
+const ics=items=>'BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Accliv Group//Key dates//EN\r\n'+items.map(([d,t,note])=>{const s=d.replace(/-/g,''),e=new Date(d+'T00:00:00');e.setDate(e.getDate()+1);
+ return 'BEGIN:VEVENT\r\nUID:'+s+'-'+t.replace(/[^A-Za-z0-9]/g,'').slice(0,30)+'@acclivgroup.com\r\nDTSTAMP:20261224T000000Z\r\nDTSTART;VALUE=DATE:'+s+'\r\nDTEND;VALUE=DATE:'+e.getFullYear()+pad(e.getMonth()+1)+pad(e.getDate())+'\r\nSUMMARY:'+t.replace(/[,;]/g,' ')+'\r\nDESCRIPTION:'+note.replace(/[,;]/g,' ')+' (acclivgroup.com/market.html)\r\nEND:VEVENT\r\n'}).join('')+'END:VCALENDAR\r\n';
+const href=items=>'data:text/calendar;charset=utf-8,'+encodeURIComponent(ics(items));
+const lis=[...document.querySelectorAll('#dates .kdates li')],all=[];
+lis.forEach(li=>{const d=li.querySelector('time').getAttribute('datetime'),t=li.querySelector('h3').textContent,note=li.querySelector('p').textContent;all.push([d,t,note]);
+ const a=document.createElement('a');a.className='icslink';a.textContent='Add to calendar';a.href=href([[d,t,note]]);a.download=t.replace(/[^A-Za-z0-9]+/g,'-').toLowerCase()+'.ics';li.querySelector('div').appendChild(a);});
+const allA=$('icsAll');if(allA&&all.length){allA.href=href(all);allA.download='accliv-key-dates.ics';}
+})();
+</script>
 </body>
 </html>
