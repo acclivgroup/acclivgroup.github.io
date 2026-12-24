@@ -644,3 +644,12 @@ header.solid .bar{background:var(--card)!important}
 .rentcell .btn.line{color:var(--blue);border-color:rgba(29,51,184,.3)}
 .icslink{display:inline-block;margin-top:8px;font-size:13px;font-weight:600}
 .onblue .head p a{color:var(--lime)}
+
+/* ---------- returning visitors: start over, what's new ---------- */
+.clearbtn{background:transparent;border:0;color:rgba(235,238,255,.75);text-decoration:underline;font:inherit;font-size:14px;cursor:pointer;padding:0 6px}
+.newlist{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.newlist a{display:block;padding:18px 20px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.newlist a:hover{border-color:var(--blue)}
+.newlist b{display:block;font-size:17px;margin-bottom:6px;color:var(--blue)}
+.newlist span{font-size:15px;color:var(--soft)}
+@media print{.clearbtn{display:none}}

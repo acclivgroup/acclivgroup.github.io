@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612241530">
+<link rel="stylesheet" href="styles.css?v=202612241531">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -79,7 +79,7 @@
           <div><label for="vUtil">Utilities you pay, per month</label><input id="vUtil" inputmode="numeric" value="0"></div>
         </div>
       </details>
-      <p class="fine">Land transfer tax and the minimum down payment use official rules. Everything marked as an estimate is yours to change. Nothing you type leaves your browser.</p>
+      <p class="fine">Land transfer tax and the minimum down payment use official rules. Everything marked as an estimate is yours to change. Nothing you type leaves your browser, and your last numbers are kept on this device for next time.</p>
     </div>
     <div class="out" aria-live="polite">
       <small style="margin:0 0 6px">Cash flow after the mortgage, per month</small>
@@ -93,7 +93,7 @@
         <div class="b"><span>Cash to close, with land transfer tax and fees</span><span id="vCash">$0</span></div>
       </div>
       <p class="warn" id="vWarn" hidden></p>
-      <div class="sharebar"><button type="button" id="shareBtn">Copy a link to these numbers</button><button type="button" class="prbtn" onclick="window.print()">Print results or save as PDF</button><span id="shareMsg" aria-live="polite"></span></div>
+      <div class="sharebar"><button type="button" id="shareBtn">Copy a link to these numbers</button><button type="button" class="prbtn" onclick="window.print()">Print results or save as PDF</button><button type="button" class="clearbtn" onclick="try{localStorage.removeItem('accliv-'+(location.pathname.split('/').pop()||'index.html'))}catch(e){};location.href=location.pathname">Start over</button><span id="shareMsg" aria-live="polite"></span></div>
     </div>
   </div>
 </div></section>
@@ -148,7 +148,7 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612241530"></script>
+<script src="site.js?v=202612241531"></script>
 <script>
 (function(){const $=id=>document.getElementById(id),num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0,money=n=>(n<0?'−':'')+'$'+Math.abs(Math.round(n)).toLocaleString('en-CA'),pct=n=>(n<0?'−':'')+Math.abs(n*100).toFixed(1)+'%';
 const LTT=p=>{let prev=0,t=0;for(const [c,r] of [[55000,.005],[250000,.01],[400000,.015],[2000000,.02],[Infinity,.025]]){t+=Math.max(0,Math.min(p,c)-prev)*r;prev=c;if(p<=c)break}return t};
@@ -170,7 +170,7 @@ function run(){const p=num($('vPrice').value),d=num($('vDown').value),r=num($('v
  if(p&&d<need-1){w.hidden=false;w.textContent=(live?'Living in one unit, the minimum down payment here is ':'For a rental you won’t live in, the minimum down payment is 20%: ')+money(need)+'.'}
  else if(live&&flow<0){w.hidden=false;w.textContent='Your own unit’s rent is left out, so a small shortfall can still beat renting elsewhere. Compare it with your current rent.'}
  else w.hidden=true;}
-const q=new URLSearchParams(location.search);ids.forEach(i=>{if(q.has(i)){const e=$(i);if(e.type==='checkbox')e.checked=q.get(i)==='1';else e.value=q.get(i)}});
+const q=new URLSearchParams(location.search);const g_=id=>document.getElementById(id);const KEY='accliv-'+(location.pathname.split('/').pop()||'index.html');let saved={};if(![...q.keys()].length){try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(err){}}ids.forEach(i=>{const e=g_(i);if(!e)return;const v=q.has(i)?q.get(i):(i in saved?saved[i]:null);if(v===null)return;if(e.type==='checkbox')e.checked=String(v)==='1';else e.value=(e.getAttribute('inputmode')==='numeric'&&/^\d+(\.\d+)?$/.test(String(v)))?Number(v).toLocaleString('en-CA'):v});const keep=()=>{const o={};ids.forEach(i=>{const e=g_(i);if(e)o[i]=e.type==='checkbox'?(e.checked?'1':'0'):e.value});try{localStorage.setItem(KEY,JSON.stringify(o))}catch(err){}};ids.forEach(i=>{const e=g_(i);if(e){e.addEventListener('input',keep);e.addEventListener('change',keep)}});
 $('shareBtn').addEventListener('click',async()=>{const u=new URL(location.href.split('?')[0]);ids.forEach(i=>{const e=$(i);u.searchParams.set(i,e.type==='checkbox'?(e.checked?'1':'0'):String(num(e.value)||e.value))});try{await navigator.clipboard.writeText(u.toString());$('shareMsg').textContent='Link copied with these numbers.'}catch(err){$('shareMsg').textContent=u.toString()}});
 ids.forEach(id=>$(id).addEventListener('input',run));run();})();
 </script>
