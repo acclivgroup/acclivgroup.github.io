@@ -653,3 +653,18 @@ header.solid .bar{background:var(--card)!important}
 .newlist b{display:block;font-size:17px;margin-bottom:6px;color:var(--blue)}
 .newlist span{font-size:15px;color:var(--soft)}
 @media print{.clearbtn{display:none}}
+
+/* ---------- market trend ---------- */
+.tcharts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.tchart{margin:0;padding:18px 18px 8px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.tchart figcaption{font-size:14px;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.tchart svg{width:100%;height:auto;display:block}
+.tchart .tg{stroke:var(--line);stroke-width:1}
+.tchart .tl{font-size:12px;fill:var(--soft)}
+.tchart .tline{fill:none;stroke:var(--blue);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.tchart .td{fill:var(--blue);stroke:#fff;stroke-width:2}
+.ttable{margin-top:18px;overflow-x:auto}
+.ttable table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:16px;overflow:hidden}
+.ttable th,.ttable td{padding:10px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.ttable th:first-child,.ttable td:first-child{text-align:left}
+.ttable th{font-size:13px;color:var(--soft);font-weight:600}
