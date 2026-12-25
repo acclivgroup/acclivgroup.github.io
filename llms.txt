@@ -1,0 +1,46 @@
+# Accliv Group
+
+> Free calculators and plain-language guides for buying, renting, investing and leasing property in Ottawa, Ontario, Canada. Every figure is sourced from an official body (Province of Ontario, CRA, CMHC, Bank of Canada, Landlord and Tenant Board, City of Ottawa, Ottawa Real Estate Board) and dated. General information, not legal, tax or financial advice.
+
+Sources for every page are listed at https://acclivgroup.com/sources.html. Content is in Canadian English and covers Ottawa and Ontario rules.
+
+## Calculators
+
+- [Cash to close calculator for Ottawa home buyers](https://acclivgroup.com/cash-to-close.html): Enter a price and down payment to see the total cash you need on closing day in Ottawa: land transfer tax, the 8% tax on mortgage insurance, and estimated legal, title, inspection and moving costs.
+- [How much house can I afford in Ottawa? Mortgage affordability calculator](https://acclivgroup.com/affordability.html): Find the highest price you could qualify for in Ottawa from your income, savings and debts, with property tax estimated from the price, CMHC debt limits and the stress test.
+- [Mortgage payment calculator for Ottawa homes](https://acclivgroup.com/mortgage-calculator.html): Estimate a monthly mortgage payment with Canadian compounding and CMHC insurance, plus estimated Ottawa property tax and home insurance, the minimum down payment and the stress-test rate.
+- [Ontario land transfer tax calculator for Ottawa](https://acclivgroup.com/land-transfer-tax.html): Work out Ontario land transfer tax on an Ottawa home, with the first-time buyer refund of up to $4,000 and the rate for each band.
+- [Rent or buy in Ottawa? A rent vs buy calculator](https://acclivgroup.com/rent-vs-buy.html): Compare renting and buying a home in Ottawa over the years you plan to stay. Enter the price, down payment, rate and rent; we estimate property tax, insurance, upkeep and closing costs.
+- [Rental property calculator for Ottawa: cash flow, cap rate and adding a unit](https://acclivgroup.com/rental-property.html): Work out cash flow, cap rate, cash-on-cash return and debt coverage on an Ottawa rental or multi-unit home, plus the down payment rules for rentals and the rules for adding a unit.
+- [Leasing commercial space in Ottawa: lease cost calculator and the basics](https://acclivgroup.com/commercial.html): Work out the true monthly cost of a commercial space in Ottawa, with base rent, additional rent and HST, and learn how commercial leases differ from residential ones in Ontario.
+
+## Guides
+
+- [Buying a home in Ottawa, in six steps](https://acclivgroup.com/buying-guide.html): How to buy a home in Ottawa and Ontario, from pre-approval and the stress test to closing day, plus the FHSA, Home Buyers' Plan and land transfer tax refund.
+- [First-time home buyer checklist for Ottawa, Ontario](https://acclivgroup.com/buyer-checklist.html): A step-by-step checklist for first-time buyers in Ottawa, from credit checks, FHSA and pre-approval to the offer, closing costs and closing day. Tick it off or print it.
+- [Closing costs when buying in Ottawa](https://acclivgroup.com/closing-costs.html): What you pay on top of the price when buying a home in Ottawa: land transfer tax, legal fees, title insurance, inspection, adjustments, tax on mortgage insurance and more.
+- [Renting in Ottawa: leases, deposits and the 2027 rent guideline](https://acclivgroup.com/renting.html): What Ontario tenants should know before renting in Ottawa: the standard lease, rent deposits, the 1.9% rent increase guideline for 2027, and their rights.
+- [A guide for Ottawa landlords: notices, notice dates and fair screening](https://acclivgroup.com/landlords.html): Work out the earliest date an N1, N4, N12 or N13 notice can name, see the compensation owed, and the Ontario rules on screening tenants, deposits, entry and repairs.
+- [Moving to Ottawa: a first-weeks checklist, renting and buying as a newcomer](https://acclivgroup.com/moving-to-ottawa.html): New to Ottawa? Set up OHIP, your licence, Presto and utilities, rent without Canadian credit history, and check the rules for buying as a newcomer.
+- [Ontario real estate glossary in plain English](https://acclivgroup.com/glossary.html): Ontario real estate terms explained in plain English, from adjustments and amortization to the stress test and status certificate.
+
+## Ottawa market and neighbourhoods
+
+- [Ottawa housing market this week: prices, rates and key dates](https://acclivgroup.com/market.html): The latest Ottawa resale figures and Bank of Canada rate in plain language, what each number means, and the rate and tax dates coming up.
+- [Ottawa neighbourhoods guide: Kanata, Barrhaven, Orléans and more](https://acclivgroup.com/neighbourhoods.html): Compare six Ottawa neighbourhoods and take a quick quiz to see which fit how you live, then read a full guide to each one.
+- [Living in Kanata, Ottawa: homes, transit and what is close by](https://acclivgroup.com/neighbourhoods/kanata.html): A plain guide to Kanata in Ottawa: the homes you will find, how people get around, what is nearby, who it suits and how to check schools.
+- [Living in Barrhaven, Ottawa: homes, transit and what is close by](https://acclivgroup.com/neighbourhoods/barrhaven.html): A plain guide to Barrhaven in Ottawa: the homes you will find, how people get around, what is nearby, who it suits and how to check schools.
+- [Living in Stittsville, Ottawa: homes, transit and what is close by](https://acclivgroup.com/neighbourhoods/stittsville.html): A plain guide to Stittsville in Ottawa: the homes you will find, how people get around, what is nearby, who it suits and how to check schools.
+- [Living in Orléans, Ottawa: homes, transit and what is close by](https://acclivgroup.com/neighbourhoods/orleans.html): A plain guide to Orléans in Ottawa: the homes you will find, how people get around, what is nearby, who it suits and how to check schools.
+- [Living in Westboro, Ottawa: homes, transit and what is close by](https://acclivgroup.com/neighbourhoods/westboro.html): A plain guide to Westboro in Ottawa: the homes you will find, how people get around, what is nearby, who it suits and how to check schools.
+- [Living in The Glebe, Ottawa: homes, transit and what is close by](https://acclivgroup.com/neighbourhoods/glebe.html): A plain guide to The Glebe in Ottawa: the homes you will find, how people get around, what is nearby, who it suits and how to check schools.
+
+## Blog: Monday Mastermind
+
+- [Blog: Ottawa housing in plain language](https://acclivgroup.com/blog.html): Regular plain-language posts about buying, renting and owning a home in Ottawa, Ontario.
+- [Monday Mastermind: What the Bank of Canada’s rate hike means for Ottawa buyers heading into 2027](https://acclivgroup.com/blog/bank-of-canada-rate-hike-ottawa-2027.html): The Bank of Canada raised its rate to 2.75% on December 9. What it means for borrowing costs and Ottawa’s balanced market, and what to watch before January 27.
+
+## About
+
+- [About Accliv Group: free Ottawa home tools and guides](https://acclivgroup.com/about.html): Why the site is called Accliv, who it is for, what it offers, and the editorial standards behind its Ottawa home tools and guides.
+- [Sources: where Accliv’s figures come from](https://acclivgroup.com/sources.html): Every source behind the Accliv Group calculators and guides, grouped by page, with the date each was checked.
