@@ -716,3 +716,11 @@ section.lift{padding-top:0;margin-top:calc(-1 * var(--s6))}
 .mmdate{display:block;font-size:13px;font-weight:600;opacity:.8;margin-bottom:8px}
 .postdate{margin-top:var(--s2);font-size:15px;font-weight:600;color:var(--lime)}
 a.crumbnow{text-decoration:none}
+.follow{margin-top:var(--s3);color:var(--soft);font-size:16px}
+.follow a{color:var(--accent)}
+.btn.nextstep.line{background:transparent;border:1.5px solid currentColor}
+/* tick lists: text flows as one block, so links stay inline */
+.ticks li{display:block;position:relative;padding-left:36px}
+.ticks li::before{position:absolute;left:0;top:0}
+.btn.nextstep.line{color:var(--accent);border-color:var(--accent)}
+.onblue .btn.nextstep.line{color:#fff;border-color:rgba(255,255,255,.6)}

@@ -18,3 +18,7 @@
 - `week.items`: the four "Ottawa this week" figures. Each needs a value, a dated note and its source name. Update `week.note` with the date you checked. Sources: OREB's monthly release, and the Bank of Canada's latest rate decision. Keep the matching links in the "home" group on sources.html.
 - `dates`: key dates, oldest first. Past dates hide themselves; keep at least four future dates in the list.
 - No build step is needed: the home page reads this file when it loads. The figures written into index.html are only a fallback.
+
+# RSS feed (feed.xml)
+
+6. Add an `<item>` for each new post at the top of `feed.xml` (title, link, guid, pubDate, one-line description).

@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=202612251704">
+<link rel="stylesheet" href="styles.css?v=202612251708">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -81,6 +81,57 @@
     <li>What documents do you still need from me?</li>
   </ul>
 </div></section>
+<section class="tight" id="savings"><div class="wrap">
+  <div class="head reveal"><div><h2>Savings plans and family help.</h2></div></div>
+  <div class="tool reveal">
+    <div class="fields">
+      <div class="row">
+        <div><label for="sBuy">Buyers on the title</label><select id="sBuy"><option value="1">One</option><option value="2">Two</option></select></div>
+        <div><label for="sYear">Year you take the money out</label><select id="sYear"><option>2026</option><option selected>2027</option><option>2028</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="sFhsa">FHSA balance, each buyer</label><input id="sFhsa" inputmode="numeric" value="24,000"></div>
+        <div><label for="sRrsp">RRSP you could use, each buyer</label><input id="sRrsp" inputmode="numeric" value="30,000"></div>
+      </div>
+      <div class="row">
+        <div><label for="sGift">Gift from family</label><input id="sGift" inputmode="numeric" value="0"></div>
+        <div><label for="sOwn">Other savings</label><input id="sOwn" inputmode="numeric" value="10,000"></div>
+      </div>
+    </div>
+    <div class="out" aria-live="polite">
+      <small style="margin:0 0 6px">Down payment you could bring</small>
+      <div class="big" id="sOut">$0</div>
+      <div class="bars">
+        <div class="b"><span>From FHSAs</span><span id="sF">$0</span></div>
+        <div class="b"><span>From RRSPs (Home Buyers’ Plan)</span><span id="sH">$0</span></div>
+        <div class="b"><span>Home Buyers’ Plan repayment, per year</span><span id="sRep">$0</span></div>
+        <div class="b"><span>Repayments start</span><span id="sStart">-</span></div>
+      </div>
+      <a class="btn nextstep" id="sNext" href="affordability.html">See the price this down payment supports</a>
+    </div>
+  </div>
+  <div class="two" style="margin-top:var(--s5)">
+    <div class="reveal"><h2>How each one works.</h2></div>
+    <ul class="ticks reveal">
+      <li>An FHSA takes up to $8,000 a year, to $40,000 in total. Unused room carries forward, up to $8,000.</li>
+      <li>The Home Buyers’ Plan lets each first-time buyer take up to $60,000 from their RRSPs, repaid over 15 years. For withdrawals from 2026 to 2028, repayment starts in the fifth year after the first withdrawal.</li>
+      <li>You can use both for the same home, as long as you meet the conditions of each when you withdraw.</li>
+      <li>A gift from immediate family can go toward the down payment if it doesn’t have to be paid back. Lenders usually ask for a signed letter saying so.</li>
+    </ul>
+  </div>
+</div></section>
+<section class="tight" id="condo"><div class="wrap two">
+  <div class="reveal"><h2>Buying a resale condo.</h2>
+    <p class="prose" style="margin-top:var(--s2)">A condo comes with a corporation you join on closing. Its finances become part of your costs, so look at them before your offer goes firm.</p></div>
+  <ul class="ticks reveal">
+    <li>Ask for the <a href="glossary.html#status-certificate">status certificate</a>. It shows the budget, the reserve fund and any legal issues. The corporation can charge up to $100, taxes included, and has 10 days to provide it.</li>
+    <li>Check whether the <a href="glossary.html#reserve-fund">reserve fund</a> can cover big repairs, with the building’s age in mind.</li>
+    <li>Read the declaration, by-laws and rules. They can limit pets, rentals, renovations and how amenities are used.</li>
+    <li>Plan for fees to change. If the corporation’s costs aren’t covered, owners can face a <a href="glossary.html#special-assessment">special assessment</a>.</li>
+    <li>Look the corporation up in the Condo Authority of Ontario’s free registry.</li>
+    <li>Add the monthly fee in the <a href="mortgage-calculator.html">mortgage payment calculator</a> to see the full cost of owning.</li>
+  </ul>
+</div></section>
 <section><div class="wrap"><p class="srcline reveal">Figures checked December 2026 · <a href="sources.html#buying-guide">Sources for this page</a></p></div></section>
 <section class="rel"><div class="wrap"><div class="head reveal"><div><h2>Related tools and guides.</h2></div></div><div class="cards"><a class="card reveal" style="--d:0.00s" href="mortgage-calculator.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M8 7h8M8 12h1M12 12h1M16 12h.01M8 16h1M12 16h1M16 16h.01"/></svg></span><h3>Mortgage payment calculator</h3><p>A monthly payment, plus a check on the minimum down payment for your price.</p><span class="go">Calculate</span></a><a class="card reveal" style="--d:0.08s" href="land-transfer-tax.html"><span class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><h3>Land transfer tax calculator</h3><p>Ontario land transfer tax for any price, with the first-time buyer refund.</p><span class="go">Calculate</span></a><a class="card reveal" style="--d:0.16s" href="closing-costs.html"><span class="ic"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span><h3>Closing costs explained</h3><p>What you pay on top of the price, and roughly how much to set aside.</p><span class="go">See the costs</span></a></div></div></section>
 <section class="tight ctab"><div class="wrap"><div class="cta reveal">
@@ -103,8 +154,13 @@
     <div class="fbot"><span>© <span id="yr">2026</span> Accliv Group · Ottawa, Ontario</span><a href="privacy.html">Privacy and cookies</a></div>
   </div>
 </footer>
-<script src="site.js?v=202612251704"></script>
+<script src="site.js?v=202612251708"></script>
 
 
+<script>(function(){const $=id=>document.getElementById(id),num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0,money=n=>'$'+Math.round(n).toLocaleString('en-CA');
+function run(){const k=num($('sBuy').value),f=num($('sFhsa').value)*k,h=Math.min(60000,num($('sRrsp').value))*k,g=num($('sGift').value),o=num($('sOwn').value),y=num($('sYear').value);
+ const t=f+h+g+o;$('sOut').textContent=money(t);$('sF').textContent=money(f);$('sH').textContent=money(h);
+ $('sRep').textContent=money(h/15);$('sStart').textContent=h?String(y+5):'-';$('sNext').href='affordability.html?aDown='+Math.round(t);}
+['sBuy','sYear','sFhsa','sRrsp','sGift','sOwn'].forEach(id=>$(id).addEventListener('input',run));run();})();</script>
 </body>
 </html>

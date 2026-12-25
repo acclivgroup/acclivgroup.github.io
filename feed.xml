@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Accliv Group: Monday Mastermind</title>
+<link>https://acclivgroup.com/blog.html</link>
+<atom:link href="https://acclivgroup.com/feed.xml" rel="self" type="application/rss+xml"/>
+<description>A weekly look at the Ottawa housing market, in plain language.</description>
+<language>en-ca</language>
+<item>
+<title>What the Bank of Canada’s rate hike means for Ottawa buyers heading into 2027</title>
+<link>https://acclivgroup.com/blog/bank-of-canada-rate-hike-ottawa-2027.html</link>
+<guid>https://acclivgroup.com/blog/bank-of-canada-rate-hike-ottawa-2027.html</guid>
+<pubDate>Fri, 25 Dec 2026 12:00:00 -0500</pubDate>
+<description>The rate is up to 2.75%, Ottawa’s market is balanced with buyers holding the edge, and what to watch before January 27.</description>
+</item>
+</channel>
+</rss>
